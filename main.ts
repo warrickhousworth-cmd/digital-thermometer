@@ -1,7 +1,7 @@
 let TempC = 0
 let TempF = 0
 basic.forever(function () {
-    if (input.temperature() == 75) {
+    if (input.temperature() == 0) {
         basic.showLeds(`
             . . . . .
             . # # # .
@@ -9,7 +9,7 @@ basic.forever(function () {
             . # # # .
             . . . . .
             `)
-    } else if (input.temperature() < 75) {
+    } else if (input.temperature() < 0) {
         basic.showLeds(`
             # . # . #
             . # # # .
@@ -17,7 +17,7 @@ basic.forever(function () {
             . # # # .
             # . # . #
             `)
-    } else if (input.temperature() > 75) {
+    } else if (input.temperature() > 0) {
         basic.showLeds(`
             . . . . .
             . # # # .
